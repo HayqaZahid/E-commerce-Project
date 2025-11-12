@@ -10,8 +10,7 @@ body {
   color: #333;
   line-height: 1.6;
 }
-
-/* Navbar */
+ 
 .navbar {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
@@ -59,8 +58,7 @@ body {
 .nav-links a.active {
   background: rgba(255,255,255,0.3);
 }
-
-/* Hero Section */
+ 
 .hero {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   padding: 4rem 2rem;
@@ -83,8 +81,7 @@ body {
   font-size: 1.3rem;
   opacity: 0.95;
 }
-
-/* Container */
+ 
 .container {
   max-width: 1200px;
   margin: 3rem auto;
@@ -106,8 +103,7 @@ body {
   color: #7f8c8d;
   font-size: 1.1rem;
 }
-
-/* Product Grid */
+ 
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -160,8 +156,7 @@ body {
   margin-bottom: 1rem;
   display: block;
 }
-
-/* Buttons */
+ 
 .btn {
   background: linear-gradient(135deg, #40519c 0%, #5b3b7c 100%);
   color: white;
@@ -195,8 +190,7 @@ body {
 .btn-danger:hover {
   box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
 }
-
-/* Auth Container */
+  
 .auth-container {
   max-width: 450px;
   margin: 4rem auto;
@@ -247,8 +241,7 @@ body {
 .auth-container a:hover {
   text-decoration: underline;
 }
-
-/* Cart Items */
+ 
 .cart-item {
   background: white;
   padding: 1.5rem;
@@ -280,8 +273,7 @@ body {
   text-align: right;
   color: #27ae60;
 }
-
-/* Product Detail */
+ 
 .product-detail-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -298,8 +290,7 @@ body {
   object-fit: cover;
   border-radius: 10px;
 }
-
-/* Orders */
+ 
 .order-card {
   background: white;
   padding: 2rem;
@@ -346,8 +337,7 @@ body {
   background: #27ae60;
   color: white;
 }
-
-/* Footer */
+ 
 .footer {
   background: #2c3e50;
   color: white;
@@ -404,8 +394,7 @@ body {
   border-top: 1px solid #34495e;
   color: #bdc3c7;
 }
-
-/* Responsive */
+ 
 @media (max-width: 768px) {
   .hero-title {
     font-size: 2rem;

@@ -1,8 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const auth = require('../middleware/auth');
-
-// In-memory cart (you can enhance this with MongoDB)
+ 
 const carts = {};
 
 router.get('/', auth, (req, res) => {

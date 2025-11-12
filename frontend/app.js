@@ -47,7 +47,6 @@ function logout() {
     window.location.href = 'index.html';
   }
 }
-
-// Initialize
+ 
 updateNav();
 loadProducts();
